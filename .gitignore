@@ -1,9 +1,10 @@
-# Excel files (prevent any spreadsheets from being pushed)
+# Excel files (prevent spreadsheets from being pushed, except conversionmapping.xlsx)
 *.xlsx
 *.xlsm
 *.xls
 *.xlsb
 ~$*
+!conversion_tables/conversionmapping.xlsx
 
 # Generated outputs and logs
 output/
